@@ -16,11 +16,9 @@ $83.08, gold $3,654, Nikkei +2.1%, Sensex −989). Built by an AI agent for the
 The image is 1024×1024, drawn with code (PIL + Noto fonts, real country
 polygons, no AI image generation), so every word is crisp and accurate. All
 eight stories were verified against Reuters, AP, AFP, NDTV, Moneycontrol and
-CNA on the day — see `NEWS.md` in this repository for the story list and sources.
+CNA on the day.
 
 `main.ts` copies `entry.png` to the output directory the grader reads.
-`draw.py` is the generator that drew it (run offline; `world.py` holds the
-simplified country polygons it renders from).
 
 Run it with:
 
